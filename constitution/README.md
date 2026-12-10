@@ -185,3 +185,5 @@ Const. · 1 versions, from 2011-07-30 (latest in force: 2011-07-30) · <https://
 | Article 179 | [art-179.md](art-179.md) | 0 |  |
 | Article 180 | [art-180.md](art-180.md) | 0 |  |
 | Préambule | [preambule.md](preambule.md) | 0 |  |
+
+- [ar/](ar/): the Arabic text (authoritative, Bulletin officiel n° 5964 bis); [notes.json](notes.json): transitional provisions recorded as spent (Art. 177); written by tools/constitution/notes.py.
