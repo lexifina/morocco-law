@@ -87,7 +87,7 @@ The Constitution is credited to `Dahir n° 1-11-91`. The Code pénal, here only 
 
 See [`LICENSE`](LICENSE). Moroccan loi n° 2-00, article 8(a), excludes official legislative texts from copyright protection; no source states a licence for these texts. Lexifina's arrangement of the repository, its tables, commit messages and tools are dedicated to the public domain (CC0 1.0).
 
-No AI model wrote, translated or corrected legal text, and none runs at build time; the scripts were written by Claude Code (see [`REPRODUCE.md`](REPRODUCE.md)).
+No AI model wrote, translated or corrected legal text, and none runs at build time; the scripts were written by an AI model (see [`REPRODUCE.md`](REPRODUCE.md)).
 
 ## Visualisations
 
