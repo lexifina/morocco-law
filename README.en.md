@@ -67,7 +67,7 @@ The Constitution is credited to `Dahir n° 1-11-91`. The Code pénal, here only 
 
 ## What it does not show
 
-- **Much of Moroccan law.** The official hosts (sgg.gov.ma, adala.justice.gov.ma) do not accept a connection from our machine, so only texts of which FAOLEX or WIPO Lex publish a readable French copy are here (1036 records left out: scans without a text layer, Arabic or English texts, duplicates, no reliable date). The Code de la famille (2004) and the Code de procédure pénale are missing: no readable French copy was found. The Code du travail (2003) is held: no source held here confirms its in-force day.
+- **Much of Moroccan law.** The official hosts (sgg.gov.ma, adala.justice.gov.ma) do not accept a connection from our machine, so only texts of which FAOLEX, WIPO Lex or Internet Archive copies of Bulletin officiel issues give a readable French copy are here (1036 records left out: scans without a text layer, Arabic or English texts, duplicates, no reliable date). The Code de la famille (2004) and the Code de procédure pénale are missing: no readable French copy was found. The Code du travail (2003) is held: no source held here confirms its in-force day.
 - **The history of each text.** Each text has one version, as published (or consolidated); amending laws are not applied as separate versions.
 - **The Code pénal's history.** It is one consolidated text: not the 1962 text, the amending laws are not separate versions, and amendments made after loi n° 33-18 are not applied.
 - **Eight articles of the Code pénal.** Articles 19 to 23 are missing from the WIPO Lex PDF's text layer, and articles 289 to 291 are not printed in it (repealed), so they have no file.
@@ -82,6 +82,7 @@ The Constitution is credited to `Dahir n° 1-11-91`. The Code pénal, here only 
 | [WIPO Lex](https://www.wipo.int/wipolex/en/legislation/details/19795) | Official text republished by WIPO (MA088) | one consolidated text | The Code pénal as amended to loi n° 33-18, retrieved 30 October 2026 |
 | [WIPO Lex](https://www.wipo.int/wipolex/en/legislation/members/profile/MA) | Ministry of Justice consolidated texts and published texts, republished by WIPO (secondary copy) | one text per code | DOC, Code de commerce, Code de procédure civile and other texts, retrieved 27 November 2026 |
 | [FAOLEX](https://faolex.fao.org/) (FAO) | Bulletin officiel texts (French edition) copied by FAO (secondary copy) | the published text | Lois, dahirs, décrets and arrêtés; Bulletin officiel number and day from the record; retrieved 27 November 2026 |
+| [Bulletin officiel, official translation edition](https://web.archive.org/web/2/https://www.sgg.gov.ma/BO/FR/) (Secrétariat général du Gouvernement) | Issues copied by the Internet Archive (secondary copy; sgg.gov.ma does not answer from our machine) | the published text | Promulgated laws, cut from the promulgation dahir to the note "Le texte en langue arabe a été publié dans l’édition générale …"; dated by that general edition's day; from 13 December 2026 |
 
 ## Licence
 
